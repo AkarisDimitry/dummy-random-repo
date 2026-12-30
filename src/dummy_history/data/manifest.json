@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "dummy-random-repo",
+      "tip": "807f56350f7ab82f1f302fe32654def9c0828b49",
+      "commits": 447,
+      "snapshots": [
+        {
+          "original_path": "data.json",
+          "resource": "originals/dummy-random-repo/data.json",
+          "kind": "dummy-text",
+          "bytes": 2990,
+          "sha256": "77d925885fb45fa152958c48696082afffadc9c25cd25f6a9286510f91eda6c4"
+        },
+        {
+          "original_path": "dummy.txt",
+          "resource": "originals/dummy-random-repo/dummy.txt",
+          "kind": "dummy-text",
+          "bytes": 9260,
+          "sha256": "ab09e4c8b7eb752cdb36c5dc963214194180fbfb89c4842f69a7437b2cbf9f54"
+        },
+        {
+          "original_path": "dummy1.txt",
+          "resource": "originals/dummy-random-repo/dummy1.txt",
+          "kind": "dummy-text",
+          "bytes": 1430,
+          "sha256": "b8ff5b124a8b71646030b44c75acebfbaf79740a8ad5a34faaeec9f15fccec33"
+        },
+        {
+          "original_path": "main.py",
+          "resource": "originals/dummy-random-repo/main.py.txt",
+          "kind": "python-source",
+          "bytes": 2429,
+          "sha256": "6c3da2d7dbe971889ff5b2a809ee6caa6779778713ae0e9537e33597d9f0db0d"
+        }
+      ]
+    },
+    {
+      "name": "dummy-random-repo2",
+      "tip": "245aead80403743870c1a6db646d2ac7e508fd1f",
+      "commits": 3229,
+      "snapshots": [
+        {
+          "original_path": "data.json",
+          "resource": "originals/dummy-random-repo2/data.json",
+          "kind": "json",
+          "bytes": 38,
+          "sha256": "b0e492908f9df2515a0139c29129a1ae631174946f34123689a0639c0566e1c4"
+        },
+        {
+          "original_path": "main_2.py",
+          "resource": "originals/dummy-random-repo2/main_2.py.txt",
+          "kind": "python-source",
+          "bytes": 1366,
+          "sha256": "bc4be17fb7fa308b169cce0214a5ff059595bfabff2c88a02d76303e1ad01f58"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dummy-git-history"
+version = "0.1.0"
+description = "Unified historical synthetic Git datasets with a reproducible inspection API"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Juan Manuel Lombardi"}]
+
+[project.scripts]
+dummy-history = "dummy_history.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.9"]
+examples = ["matplotlib>=3.8", "numpy>=1.24", "Pillow>=10"]
+docs = ["sphinx>=7,<10", "sphinx-rtd-theme>=3,<4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = false
+
+[tool.setuptools.package-data]
+dummy_history = ["data/*.json", "data/*.csv", "data/originals/*/*"]
+
+[tool.ruff]
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,25 @@
+name: Tests
+on:
+  push:
+    branches: [master]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install ".[dev]"
+      - run: ruff check src tools tests examples main.py
+      - run: ruff format --check src tools tests examples main.py
+      - run: pytest -q
+      - run: dummy-history verify
+      - run: |
+          git merge-base --is-ancestor 807f56350f7ab82f1f302fe32654def9c0828b49 HEAD
+          git merge-base --is-ancestor 245aead80403743870c1a6db646d2ac7e508fd1f HEAD

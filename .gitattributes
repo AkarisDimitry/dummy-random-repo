@@ -1,0 +1,2 @@
+# Preserve the historical snapshot blobs exactly on every platform.
+src/dummy_history/data/originals/** -text -diff
